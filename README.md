@@ -130,4 +130,5 @@ Columbia University — Deep Learning Final Project
 ## Links
 
 Final 3-minute presentation : https://youtu.be/91zBK0UPk9I?si=3f1xwHkLkeFlwkuP
+
 Short demo (within presentation) : https://youtu.be/gYmNxaTIb0o?si=pIkzEhTqBxtlCnLj
